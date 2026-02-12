@@ -1,4 +1,4 @@
-import { Activity, Heart, Brain, Users, Clock, ShieldCheck } from 'lucide-react';
+import { Activity, Heart, Brain, Users } from 'lucide-react';
 import { NavItem, ServiceItem, TestimonialItem, FaqItem } from './types';
 
 export const NAV_ITEMS: NavItem[] = [

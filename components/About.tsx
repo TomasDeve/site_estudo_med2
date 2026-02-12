@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, BookOpen, Clock } from 'lucide-react';
+import { Award, BookOpen } from 'lucide-react';
 
 const About: React.FC = () => {
   return (
